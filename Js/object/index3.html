@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        <script>
+    //             -Tao index3.html:
+
+    // -   lây obj trong localstora ra (chu y kiem tra)
+    // -   console xem có obj đã thêm trong bài 2 chưa?
+    // -   Dùng map để duyêt và hiển thị các value và key dưới dạng console
+    // -   Sau đó tim cách xoá 1 obj, ( xoá obj bằng key).
+    // -   Rôi dua obj vao tiếp localstora
+
+        var Obj3=localStorage.getItem("newObj")
+        if(Obj3){
+            Obj3=JSON.parse(Obj3)
+            Object.keys(Obj3).map((key, value)=>{
+                delete Obj3.NewObj
+            })
+            console.log(Obj3)
+            localStorage.setItem("Obj3", JSON.stringify(Obj3))
+        }else{
+            console.log("Khong tim thay Obj")
+        }
+        </script>
+    </body>
+    </html>
+</body>
+</html>

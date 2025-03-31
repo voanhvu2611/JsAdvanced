@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+    </head>
+    <body>
+        <script>
+            var person = {
+              name: "Vu",
+              age: 23,
+              phone: 123
+            }
+
+
+            person.address = "Da Nang"
+
+            // delete person.age
+
+            // console.log(person)
+
+            // [name, age]
+            Object.keys(person).map((key, index) => {
+              // person.key
+              console.log(person[key])
+            })
+        </script>
+    </body>
+</html>

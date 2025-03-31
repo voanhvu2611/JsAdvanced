@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- -   tao index6.html
+
+*   lay obj bên bài index5 ra(chu y kiem tra co k)
+*   dung vòng lặp map hiển thị duy nhất 1 số 9 ra
+*   từ vào obj này, dùng MAP(hoac for) lấy các value > 5 ra và đưa vào obj mới , và consolo obj cuối cùng để xem kêt quả.
+*   dua obj mới nay vao local -->
+
+    <script>
+        var index9=JSON.parse(localStorage.getItem("index8"))
+        if(index9){
+            Object.keys(index9).map((key)=>{
+                if(index9[key]==9){
+                    console.log(index9[key])
+                }
+            })
+        var newObj={}
+        Object.keys(index9).map((key)=>{
+            if(index9[key]>5){
+                newObj[key]=index9[key]
+            }
+        })
+        console.log(newObj)
+        localStorage.setItem("newObject", JSON.stringify(newObj))
+        }
+        else{
+            console.log("kh tim thay obj")
+        }
+    </script>
+</body>
+</html>

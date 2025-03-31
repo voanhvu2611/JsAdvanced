@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+//  tao index7.html
+
+// *lay array bên bài index5 ra(chu y kiem tra co k)
+// *tao 1 array mới có value 11-20
+// *merge array cũ va array mới vao lại làm 1 .
+// *sau đo tinh tổng các value có trong array mới này. -->
+        var index7=JSON.parse(localStorage.getItem("index5"))
+        if(index7){
+            var newArray=index7
+            for(var i=11;i<=20;i++){
+                newArray.push(i)
+            }
+            console.log(index7)
+            //console.log(index7)
+            //console.log(newArray)
+            //var mergeArray=[].concat(index7,newArray)
+            //var mergeArray=index7
+            // for(var i=0;i<=newArray.length-1;i++){
+            //     index7.push(newArray[i])
+            // }
+            //console.log(index7)
+            // var sumArray=0
+            // for(var i=0;i<=mergeArray.length-1;i++){
+            //     //sumArray+=mergeArray[i]
+            // }
+            // mergeArray.map((item, index)=>{
+            //     sumArray+=item
+            // })
+            // console.log(sumArray)
+        }else{
+            console.log("Khong tim thay array")
+        }
+    </script>
+</body>
+</html>

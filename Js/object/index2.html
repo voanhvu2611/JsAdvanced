@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- -   Tạo tiếp 1 trang index2.html :
+    -   gọi obj trong localstora ở bài 1 ra( nhớ phải kiêm tra )
+    -   Dùng map để duyêt và hiển thị các value và key dưới dạng console
+    -   sau đo add thêm 1 ọbj mới vào obj cũ trc đó và đưa vao localstora. -->
+    <script>
+        var Obj=localStorage.getItem("index1")
+        if(Obj){
+            Obj=JSON.parse(Obj)
+            Object.keys(Obj).map((key, value)=>{
+            })
+            console.log(Obj)
+            Obj.NewObj={
+                class: "12A3",
+                year: 2002
+            }
+            localStorage.setItem("newObj",JSON.stringify(Obj))
+            console.log(Obj)
+        }
+        else{
+            console.log("Kh tim thay obj")
+        }
+    </script>
+</body>
+</html>

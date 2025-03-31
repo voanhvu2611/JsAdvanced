@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      var person = {
+        name: 'Vu',
+        age: 23,
+      }
+
+      // Để lấy value của object sẽ dùng như sau:
+      var tenCuaBan = person.name
+      var tuoi = person.age
+
+      // Object có thể xoá hoặc thêm giá trị vào
+      // Thêm:
+
+      person.phone = '0838380796'
+
+
+      // Xoá:
+      // delete person.age
+      // console.log(person);
+
+      // Cập nhập 1 giá trị của object:
+      person.age = 25
+      // console.log(person);
+
+      // Để lặp qua 1 Object sẽ làm như sau:
+      // Object.key sẽ lấy những key của object ra tạo thành 1 mảng và lặp qua các key đó
+      // key chính là các key của object
+      // để lấy giá trị của từng key thì dùng person[key]
+      Object.keys(person).map((key, index) => {
+                console.log(person[key]);
+      })
+    </script>
+  </body>
+</html>

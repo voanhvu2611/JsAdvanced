@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+<body>
+
+  <style type="text/css">
+      img.xx{
+        width: 100%;
+        height: 40%;
+        position: fixed;
+        top: 0;
+        right: 0;
+        left: 0;
+      }
+      div{
+        width: 500px;
+        height: 400px;
+        display: inline-block;
+        border: 2px solid red;
+        position: relative;
+      }
+      div img.yy{
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        z-index: 1;
+      }
+      div img.zz{
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        z-index: 0;
+      }
+  </style>
+
+
+
+  <img class="xx" src="https://icdn.24h.com.vn/upload/4-2024/images/2024-11-06/455x303/1730859186-44-thumbnail-width740height495_anh_cat_3_2.jpg">
+
+  <div>
+    <img class="yy" width="50px" src="https://icdn.24h.com.vn/upload/4-2024/images/2024-11-06/455x303/1730870000-795-thumbnail-width740height495_anh_cat_3_2.jpg">
+
+    <img class="zz" width="50px" src="https://icdn.24h.com.vn/upload/4-2024/images/2024-11-06/455x303/1730881073-996-thumbnail-width740height495_anh_cat_3_2.jpg">
+  </div>
+</body>
+</html>

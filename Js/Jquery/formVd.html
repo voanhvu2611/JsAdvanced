@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+    </head>
+    <body>
+        <style>
+            label, button {
+              margin-top: 20px;
+            }
+            input, select {
+              margin-top: 10px;
+              display: block;
+            }
+        </style>
+        <form action="">
+            <!-- Thẻ input dùng để nhập nội dung ngắn -->
+            <!-- type: định dạng nhập của thẻ input,
+        1 số type thông dụng:
+        text: chữ, number: số, file: 1 loại file được upload lên, checkbox -->
+            <label for="ho">Nhap ho</label>
+            <input type="text" id="ho" placeholder="Nhap vao ho cua ban" />
+
+            <!-- ********* -->
+            <label for="ten">Nhap ten </label>
+            <input type="text" id="ten" placeholder="Nhap vao ten cua ban" />
+            <!-- ********* -->
+
+            <!-- <label for="">Nhap mo ta ve ban</label> -->
+            <!-- Text area dùng để nhập nội dung văn bản dài -->
+            <!-- <textarea name="" id="" cols="30" rows="10"></textarea> -->
+
+            <!-- ********* -->
+
+            <!-- Thẻ select option dùng để tạo 1 menu dropdow chọn data -->
+            <label for="gioitinh">Chon gioi tinh</label>
+            <select name="" id="gioitinh">
+                <option value="nam">Nam</option>
+                <option value="nu">Nu</option>
+            </select>
+
+            <!-- ***** -->
+            <!-- Input type checkbox se tra ve true false khi lay value cua no -->
+            <label for="">Ban co muon luu mat khau khong?</label>
+            <input type="checkbox" id="luuMk" />
+
+            <button type="submit">Submit</button>
+        </form>
+        <script
+            src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+            integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        ></script>
+        <script>
+            $(document).ready(function() {
+              $('form').submit(function(event){
+                event.preventDefault() // Ngăn sự kiện submit mặc định của form
+
+
+                var ho = $('input#ho').val()
+                var ten = $('input#ten').val()
+                var gioitinh = $('select#gioitinh').val()
+                var luuMk = $('input#luuMk').prop('checked')
+
+                console.log("Thong tin cua ban la: ", {
+                  ho, ten, gioitinh, luuMk
+                });
+
+                  // if(ten == "") {
+                  //       alert("Vui lòng nhập ten!")
+                  //     }  else {
+                  //       console.log({gender, ten, password})
+                  //     }
+
+                  //     if(!ten) {
+                  //       alert("Vui lòng nhập ten!")
+                  //     }  else {
+                  //       console.log({gender, ten, password})
+                  //     }
+              })
+            })
+        </script>
+    </body>
+</html>

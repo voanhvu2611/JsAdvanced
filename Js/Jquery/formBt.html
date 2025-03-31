@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+      integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <!-- ## Bai 1
+    Tạo giúp a cái form tương tự thế này, k cần đẹp.
+    Phần capcha bỏ đi.
+    Chỗ nội dung dùng thẻ "textarea"
+
+    Viết hàm click vao button của form thi:
+    - hiển thị lỗi bên dưới mỗi input nếu thẻ đó chưa nhâp
+    - Ok hết nghĩa là tất cả đã nhập thì thông báo thành công -->
+    <style>
+        label{
+            margin-right: 10px;
+            font-weight: bold;
+            font-size: 15px;
+        }
+        input{
+            width: 250px;
+            margin: 10px 0 5px 10px;
+        }
+        textarea{
+            width: 250px;
+            height: 150px;
+            margin: 10px 0 5px 10px;
+        }
+        .container{
+            margin: 0 auto;
+            border: 1px solid #78b43d;
+            max-width: 500px;
+            width: 100%;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+        .content{
+            background-color: #78b43d;
+            width: 100%;
+            border-bottom: 1px solid #78b43d ;
+            border-top: 1px solid #78b43d;
+        }
+        h1{
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: aliceblue;
+            text-align: center;
+            font-size: 16px;
+            
+        }
+        button{
+            width: 50px;
+            margin-right: 5px;
+            margin-top: 5px;
+        }
+    </style>
+    <form action="">
+        <div class="container">
+        <div class="content">
+            <h1>Góp ý - Liên hệ với 24h</h1>
+        </div>
+        <table style="margin-left: 30px;">
+            <tr>
+                <td><label style="float: right;" for="ten">Họ Và Tên </label></td>
+                <td>
+                    <input style="display: block;" type="text" id="ten">
+                    <span class="ten" style="display: none; margin-left: 10px; color: red;">Bạn Chưa Nhập Tên</span>
+                </td>
+            </tr>
+            <tr>
+                <td><label style="float: right;" for="gmail">Địa chỉ email </label></td>
+                <td>
+                    <input style="display: block;" type="email" id="gmail">
+                    <span class="dcemail" style="display: none; margin-left: 10px; color: red;">Bạn Chưa Nhập email</span>
+                </td>
+            </tr>
+            <tr>
+                <td><label style="float: right;" for="sdt">Số điện thoại </label></td>
+                <td>
+                    <input style="display: block;" type="text" id="sdt">
+                    <span class="sdt" style="display: none; margin-left: 10px; color: red;">Bạn Chưa Nhập Số Điện Thoại</span>
+                </td>
+            </tr>
+            <tr>
+                <td><label style="float: right;" for="diachi">Địa chỉ nơi cư trú </label></td>
+                <td>
+                    <input style="display: block;" type="text" id="diachi">
+                    <span class="dc" style="display: none; margin-left: 10px; color: red;">Bạn Chưa Nhập Địa Chỉ</span>
+                </td>
+            </tr>
+            <tr>
+                <td><label style="float: right;" for="tieude">Tiêu đề </label></td>
+                <td>
+                    <input style="display: block;" type="text" placeholder="Góp ý 24h" id="tieude">
+                    <span class="td" style="display: none; margin-left: 10px; color: red;">Bạn Chưa Nhập Tiêu Đề</span>
+                </td>
+            </tr>
+            <tr>
+                <td><label style="float: right;" for="noidung">Nội Dung </label></td>
+                <td>
+                    <textarea style="display: block;" id="noidung"></textarea>
+                    <span class="nd" style="display: none; margin-left: 10px; color: red;">Bạn Chưa Nhập Nội Dung</span>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" style="text-align: center;">
+                    <button type="submit">Gửi</button>
+                    <button type="button">Thoát</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+</div>
+    <script>
+        $(document).ready(function(){
+            $("form").submit(function(event){
+                event.preventDefault()
+                var check=true
+                var ten = $("#ten").val()
+                var email= $("#gmail").val()
+                var sdt = $("#sdt").val()
+                var diachi = $("#diachi").val()
+                var tieude = $("#tieude").val()
+                var noidung = $("#noidung").val()
+                if (ten == "") {
+                    $(".ten").show()
+                    check = false
+                } else {
+                    $(".ten").hide()
+                }
+
+                if (email == "") {
+                    $(".dcemail").show()
+                    check = false
+                } else {
+                    $(".dcemail").hide()
+                }
+
+                if (sdt == "") {
+                    $(".sdt").show()
+                    check = false
+                } else {
+                    $(".sdt").hide()
+                }
+
+                if (diachi == "") {
+                    $(".dc").show()
+                    check = false
+                } else {
+                    $(".dc").hide()
+                }
+
+                if (tieude == "") {
+                    $(".td").show()
+                    check = false
+                } else {
+                    $(".td").hide()
+                }
+
+                if (noidung == "") {
+                    $(".nd").show()
+                    check = false
+                } else {
+                    $(".nd").hide()
+                }
+
+                if (check) {
+                    console.log("Form:", {ten, email, sdt, diachi, tieude, noidung})
+                    alert("Form đã được gửi thành công!")
+                }
+            })
+        })
+    </script>
+</body>
+</html>

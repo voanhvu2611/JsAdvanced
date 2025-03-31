@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //  <!-- Function (Hàm) -->
+        //     // <!-- Pure function (Normal function) -->
+        //     function logAbc() {
+        //       console.log("abc")
+        //     }
+
+            // function sum(a,b) { // a và b được gọi là tham số (Khi hàm thực thi thì sẽ nhận được giá trị gửi lên tương ứng)
+            //   var tong = 0
+            //   tong = a + b
+
+            //   return tong // Trả về giá trị của 1 hàm (Nếu không return thì hàm vẫn thực thi các logic nhưng sẽ trả về giá trị là undefined)
+            // }
+
+            // var sum5And10 = sum(5, 10) // 5 và 10 được gọi là đối số
+
+            // console.log(sum5And10)
+
+        //dung for in ra cac so tu 1-10
+            //dung for in ra cac so le tu 1-10
+            //dung for duyệt qua các số tư 1-10 va in ra các số < 5
+            //dung for duyệt qua các số tư 1-10 va in ra số 6
+            //dung for tinh tong tu 1-10
+            //dung for tinh tong theo cong thuc : s = 1 + 1/n , n la số tự nhiên bất kỳ.
+
+        
+        // dung for in ra cac so tu 1-10
+        // function inSo(start, end){
+        //     for(var i=start;i<=end;i++){
+        //         console.log(i)
+        //     }
+        // }
+        // inSo(1, 10)
+
+        //dung for in ra cac so le tu 1-10
+        function inSole(start, end,isEven=true){
+            for(var i=start;i<=end;i++){
+                if(i%2!=0 && !isEven){
+                    console.log(i)
+                }
+                if(i%2==0 && isEven){
+                    console.log(i)
+                }       
+            }
+        }
+        inSole(1, 10, false)
+
+        // dung for duyệt qua các số tư 1-10 va in ra các số < 5
+        // function inSoBeHon5(start, end, num){
+        //     for(var i=start;i<=end;i++){
+        //         if(i<num){
+        //             console.log(i);
+        //         }
+        //     }
+        // }
+        // inSoBeHon5(1, 10, 5)
+        
+        // dung for duyệt qua các số tư 1-10 va in ra số 6
+        // function inSoBang6(start,end, num){
+        //     for(var i=start;i<=end;i++){
+        //         if(i==num){
+        //             console.log(i)
+        //         }
+        //     }
+        // }
+        // inSoBang6(1, 10, 6)
+
+        // dung for tinh tong tu 1-10
+        // function tinhTong(start, end){
+        //     var sum=0
+        //     for(var i=start;i<=end;i++){
+        //         sum+=i
+        //     }
+        //     console.log(sum)
+        // }
+        // tinhTong(1, 10)
+
+        // // dung for tinh tong theo cong thuc : s = 1 + 1/n , n la số tự nhiên bất kỳ
+        // function tinhTongCT(start, end){
+        //     var sum=0
+        //     var n=10
+        //     for(var i=start; i<=end;i++){
+        //         sum+=1+1/n
+        //     }
+        //     console.log(sum);
+        // }
+        // tinhTongCT(1, 76)
+
+        // // cho 3 số tự nhien, viet hàm tìm số lớn nhất : dung if else
+        // function findMaxNum(a,b,c){
+        //     var a; var b; var c;
+        //     if(a>b && a>c){
+        //         console.log(a)
+        //     }
+        //     else if(b>a && b>c){
+        //         console.log(b)
+        //     }
+        //     else{
+        //         console.log(c)
+        //     }
+        // }
+        // findMaxNum(10,25,8)
+        
+
+        // function soChansoLe(i){
+        //     if(i%2!=0){
+        //         console.log("Phai nhap so chan");
+        //     }
+        //     else if(i>100){
+        //         console.log(`So chan lon hon 100`);
+        //     }
+        //     else{
+        //         console.log(`So chan be hon 100`);
+        //     }
+        // }
+        // soChansoLe(122)
+
+        // function checkNamNhuan(year){
+        //     var year
+        //     if(year%4==0 || year%400==0 && year%100!=0 ){
+        //         console.log(`Nam ${year} la nam nhuan`)
+        //     }
+        //     else{
+        //         console.log(`Nam ${year} la nam khong nhuan`)
+        //     }
+        // }
+        // checkNamNhuan(2023)
+
+        // function namChanLe(year){
+        //     var year
+        //     if(year%2==0){
+        //         console.log(`Nam ${year} la nam chan`); 
+        //     }
+        //     else{
+        //         console.log(`Nam ${year} la nam le`); 
+        //     }
+        // }
+        // namChanLe(2023)
+
+        // function checkColor(color){
+        //     var color
+        //     if(color==`blue`){
+        //         console.log(`Day la mau xanh`)
+        //     }
+        //     else if(color==`yellow`){
+        //         console.log(`Day la mau vang`)
+        //     }
+        //     else if(color==`red`){
+        //         console.log(`Day la mau do`)
+        //     }
+        //     else{
+        //         console.log(`Cac mau khac`)
+        //     }
+        // }
+        // checkColor(blue)
+    </script>
+</body>
+</html>

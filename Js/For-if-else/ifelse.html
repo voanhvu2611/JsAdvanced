@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+    </head>
+    <body>
+        <h1>hello</h1>
+        <h2>Hiii</h2>
+        <script>
+            // 1 số toán tử hay sử dụng trong if và else
+            // Truthy: true, 1 số nào đó khác 0, "có giá trị"
+            // Falsy: false, 0, "", null, undefined, NaN,
+            /*
+            - ==: Kiểm tra 2 vế có bằng nhau hay không
+            - &&: Kiểm tra điều kiện của 2 (hoặc nhiều hơn) vế đều đúng (Nếu 1 vế sai thì sẽ trả về false)
+            - ||: Kiểm tra điều kiện của 2 (hoặc nhiều hơn) nếu có 1 điều kiện đúng thì sẽ trả về đúng
+            - > : 2 > 2 (false) Toán tứ lớn hơn. Kiểm tra 1 số có lớn hơn số còn lại hay không
+            - >=: 2 >= 2 (true) Toán tử lớn hơn hoặc bằng, kiểm tra 1 số có lớn hơn hoặc "bằng" số còn lại hay không
+            - < : 2 < 2 (false) Toán tứ bé hơn. Kiểm tra 1 số có bé hơn số còn lại hay không
+            - <=: 2 <= 2 (true) Toán tử bé hơn hoặc bằng, kiểm tra 1 số có bé hơn hoặc "bằng" số còn lại hay không
+            - % : Chia lấy dư
+            */
+            // If else (Câu điều kiện)
+            var condition = false
+            if(condition) {
+            // Nếu điều kiện đúng thì sẽ chạy vào if
+            console.log("Vào if")
+            } else {
+              console.log("Vào else")
+            // Nếu điều kiện sai thì sẽ chạy vào else
+            }
+            // Ex:
+            var a = 5;
+            var b = 18;
+            var c = 15;
+
+            if(a > b && a > c) {
+              console.log(`Số lớn nhất là ${a}`) 
+              // Template string
+            } else if(b > c && b > a) {
+              console.log(`Số lớn nhất là ${b}`)
+              // console.log(So la lon nhat la ${})
+            } else {
+              console.log(`Số lớn nhất là ${c}`)
+            }
+        </script>
+
+    </body>
+</html>

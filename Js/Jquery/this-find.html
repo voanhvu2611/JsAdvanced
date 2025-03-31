@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            .active {
+                color: red;
+            }
+        </style>
+    </head>
+    <body>
+        <ul>
+            <li class="a">Hihi</li>
+            <li class="b">Hehe</li>
+            <li class="c">Haha</li>
+        </ul>
+        <div class="cha">
+            Cha
+            <span class="con1">abc</span>
+            <span class="con2">def</span>
+        </div>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+        <script>
+            $(document).ready(function() {
+              $("li").click(function() {
+                $(this).addClass("active")
+              })
+            })
+            
+            // find: tìm thẻ con của 1 thẻ
+
+            $(".cha").click(function() {
+                var con2Text = $(this).find("span.con2").text()
+                console.log(con2Text);
+            })
+        </script>
+    </body>
+</html>

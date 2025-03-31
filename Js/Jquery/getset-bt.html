@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+  </style>
+  <body>
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+      integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+
+    <button>Click</button>
+    <img
+      src="https://photo.znews.vn/w480/Uploaded/mfnuy/2024_12_05/2024_12_04T202024Z_1825369363_UP1EKC41KHYLI_RTRMADP_3_SOCCER_ENGLAND_ARS_MUN_REPORT.JPG"
+      alt=""
+      class="img1"
+    />
+    <img
+      src="https://photo.znews.vn/w480/Uploaded/oplukaa/2024_12_02/nguyen_hoa_binh_17168714340111093985001_17333983996541322099748.jpg"
+      alt=""
+      class="img2"
+    />
+    <ul>
+        <li class="li1">l1</li>
+        <li class="li2">l2</li>
+        <li class="li3">l3</li>
+        <li class="li4">l4</li>
+    </ul>
+
+    <ul>
+        <li class="li5">l5</li>
+        <li class="li6">l6</li>
+        <li class="li7">l7</li>
+        <li class="li8">l8</li>
+    </ul>
+
+    <ul>
+        <li class="li9">l9</li>
+        <li class="li10">l10</li>
+        <li class="li11">l11</li>
+        <li class="li12">l12</li>
+    </ul>
+
+    <ul>
+        <li class="li13">l13</li>
+        <li class="li14">l14</li>
+        <li class="li15">l15</li>
+        <li class="li16">l16</li>
+    </ul>
+    <script>
+    // # BT1:
+    // Tạo 2 img, 1 button, click vào button thì lấy ảnh 1 thay vào ảnh 2
+
+    // # BT 1.1:
+    // tao 4 ul li, trong Li co trong class rieng
+    // viet ham click vao Li nao lây class cua Li ra -->
+
+      $(document).ready(() => {
+      $('button').click(function () {
+        var img = $('img.img1').attr('src')
+        $('img.img2').attr('src', img)
+        console.log(img);
+      })
+      })
+    </script>
+    <script>
+        $(document).ready(()=>{
+            $(`li`).click(function(){
+                var li=$(this).attr("class")
+                console.log(`li`)
+            })
+            })
+    </script>
+    <style>
+        .mainImg{
+            display: inline-block;
+            max-width: 1200px;
+            width: 100%;
+        }
+        .mainImg img{
+            width: 100%;
+            height: 718px;
+        }
+        .tagImg{
+            margin-top: 0;
+            padding-inline-start: 0;
+            width: 100%;
+            display: flex;
+            gap: 4px;
+        }
+        .tagImg li{
+            list-style: none;
+            width: 25%;
+            
+        }
+        .tagImg img{
+            height: 200px;
+        }
+    </style>
+<div class="mainImg">
+    <img class="mainimg1" src="https://photo.znews.vn/w1000/Uploaded/oplukaa/2024_12_02/nguyen_hoa_binh_17168714340111093985001_17333983996541322099748.jpg" alt="">
+    <ul class="tagImg">
+        <li><img class="tagimg" src="https://photo.znews.vn/w660/Uploaded/spluaaa/2024_12_05/ttxvn_thu_tuong_tap_doan_nvidia_5_3831_jpg_webp.jpg" alt=""></li>
+        <li><img class="tagimg" src="https://photo.znews.vn/w860/Uploaded/spluaaa/2024_12_05/img3703_173339989848421729102.jpg" alt=""></li>
+        <li><img class="tagimg" src="https://photo.znews.vn/w960/Uploaded/oplukaa/2024_12_02/bacTo1a.jpg" alt=""></li>
+        <li><img class="tagimg" src="https://photo.znews.vn/w1000/Uploaded/rotnba/2024_11_28/IMGC7362_znews.JPG" alt=""></li> 
+    </ul>
+</div>
+    <script>
+    // # BT2:
+    // tao html nhu trên
+    // -   trên 1 hình lớn
+    // -   dưới nhieu hình nhỏ
+    //     viet ham click vao hình nhỏ nào thi hiển thị hình đo lên trên hinh lớn
+    //     ![alt text](image.png)
+    
+    $(document).ready(function(){
+        $(`img.tagimg`).click(function(){
+            var imgBt2=$(this).attr(`src`)
+            $(`img.mainimg1`).attr(`src`, imgBt2)
+        })
+    })
+    </script>
+        <button class="btn" id="btn1">click1</button>
+        <button class="btn" id="btn2">click2</button>
+        <button class="btn" id="btn3">click3</button>
+        <button class="btn" id="btn4">click4</button>
+    <script>
+        // # BT END: Attr + This + Giải thích
+        // Tạo 4 button, click button nào thì lấy button đó ra
+        // Xem ảnh giải thích
+        $(document).ready(function(){
+            $(`.btn`).click(function(){
+                var btn=$(this).attr(btn)
+                console.log(btn)
+            })
+        })
+    </script>
+  </body>
+</html>

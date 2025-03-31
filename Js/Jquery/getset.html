@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <button class="btn">Click</button>
+    <img
+      src="https://photo.znews.vn/w480/Uploaded/zagtgt/2024_12_04/z6096158625733_7f31f475faa0db138f9cd63af1b05788.jpg"
+      alt=""
+      class="img2"
+    />
+
+    <img
+      src="https://photo.znews.vn/w480/Uploaded/ygtmvd/2024_10_23/14_znews.jpg"
+      alt=""
+      class="img3"
+    />
+
+    <a target="_blank" href="24h.com">ABC</a>
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+      integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script>
+      // Attr sẽ có 2 action:
+      //  - Get (Lấy ra giá trị)
+      // - Set (Ghi vào giá trị mới, nếu đã có thì nó sẽ ghi đè lên giá trị cũ)
+      $(document).ready(() => {
+      $("btn").click(function () {
+        //  Lấy ra giá trị src của thẻ img có class img2
+        var img2 = $('img.img2').attr('src')
+
+        //  Ghi giá trị src của thẻ img có class img3
+        $('img.img3').attr('src', img2)
+
+        console.log(img2);
+      })
+      })
+    </script>
+  </body>
+</html>

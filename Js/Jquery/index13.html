@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- # Bai 3
+
+qua trang khac lay data trong local ra, va hiện thi data ra theo table như file abc.html -->
+<script
+    src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+    integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+></script>
+<script>
+    $(document).ready(function(){
+        var index13=localStorage.getItem("index11")
+        if(index13){
+            index13=JSON.parse(index13)
+            var html=''
+        Object.keys(index13).map((key, index)=>{
+            console.log(index13[key].yy)
+        // html += "<tr>" +
+        //         "<td>"+index13[key].xx+"</td>"+
+        //         "<td>"+index13[key].yy+"</td>"
+        //     "</tr>";
+
+        // Template String (template literial)
+
+        html += `
+            <tr>
+                <td>${index13[key].xx}</td>
+                <td>${index13[key].yy}</td>
+            </tr>
+        `
+    })
+        }
+    console.log(index13)
+    $("table tbody").append(html);
+    })
+</script>
+<table>
+  
+    <thead>
+      <tr>
+        <th>name</th>
+        <th>email</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+    </tbody>
+  </table>
+</body>
+</html>

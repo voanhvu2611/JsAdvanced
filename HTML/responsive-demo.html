@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <style>
+        
+
+        .container {
+            margin: 0 auto;
+            width: 1140px;
+        }
+
+        .box1, .box2, .box3 {
+            display: inline-block;
+            height: 300px;
+        }
+
+        .box1 {
+            width: 22%;
+            background-color: aqua;
+        }
+
+        .box2 {
+            width: 48%;
+            background-color: bisque;
+        }
+        
+        .box3 {
+            width: 22%;
+            background-color: black;
+        }
+    
+     
+        /* Tablet */
+        /* 0 - 1023px */
+      @media only screen and (max-width: 1023px) {
+        .box2 {
+            width: 100%;
+        }
+
+        .box1, .box3 {
+            width: 48%;
+        }
+      }
+
+        /*0-768:  phone */
+      @media only screen and (max-width: 768px) {
+       .box1, .box2, .box3 {
+        width: 100%;
+       }
+      }
+    </style>
+
+    <div class="container">
+        <div class="box1"></div>
+        <div class="box2"></div>
+        <div class="box3"></div>
+    </div>
+
+  </body>
+</html>

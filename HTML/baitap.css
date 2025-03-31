@@ -1,0 +1,747 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.main{
+    margin: 0 auto;
+    width: 1060px;
+}
+.demo:hover{
+    color: green;
+}
+ul{
+    /*list-style: none;*/ 
+}
+a{
+    text-decoration: none;
+}
+.header{
+    top: 100%;
+    display: flex;
+    margin: 0 auto;
+    width: 1060px;
+}
+.header-logo{
+    padding-top: 5px;
+}
+.lg {
+    height: 47px;
+    border-right: 1px solid rgb(219, 217, 217);
+    padding-right: 15px;
+    margin-left: 5px;
+}
+.tt {
+    width: 98px;
+    height: 42px;
+    margin-left: 20px;
+    margin-right: 200px;
+}
+.header a{
+    padding: 20px 20px 15px 20px;
+}
+.header-a{
+    display: flex;
+}
+.header-a a{
+    color: rgb(100, 100, 100);
+    font-size: 18px;
+}
+.header-a input{
+    width: 150px;
+    text-align: center;
+    margin: 15px 10px 10px 0;
+    border: 1px solid rgb(207, 205, 205);
+    border-radius: 20px;
+}
+.taskbar{
+    width: 100%;
+    position: sticky;
+    top: 0;
+    background-color: #78b43d;
+    text-align: center;
+    
+}
+.tab-taskbar li{
+    display: inline-block;
+    padding: 10px 0;
+    margin-right: 20px;
+    color: #78b43d;
+    position: relative;
+}
+.tab-taskbar a{
+    color: white;
+    padding: 10px 5px;
+}
+.tab-tt{
+    border: 1px solid rgb(223, 223, 223);
+    border-top: 3px solid green;
+    border-radius: 0 0 7px 7px;
+}
+.tab-taskbar li:hover{
+    background-color: green;
+}
+.tab-taskbar .tab-tt li:hover{
+    background-color: #78b43d;
+}
+.tab-taskbar li .tab-tt{
+    background-color: white;
+    display: none;
+}
+.tab-taskbar li:hover .tab-tt{
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 220px;
+}
+.tab-taskbar li .tab-tt li{
+    display: block;
+    text-align: left;
+    margin: 0 10px;
+    border-bottom: 1px solid rgb(214, 212, 212);
+}
+.tab-tt a{
+    color: black;
+}
+.tab-tt a:hover{
+    color: aliceblue ;
+}
+.tab-bd{
+    border: 1px solid rgb(223, 223, 223);
+    border-top: 3px solid green;
+    border-radius: 0 0 7px 7px;
+}
+.tab-taskbar li:hover{
+    background-color: green;
+}
+.tab-bd li:hover{
+    background-color: #78b43d;
+}
+.tab-taskbar li .tab-bd{
+    background-color: white;
+    display: none;
+}
+.tab-ht li:hover{
+    background-color: #78b43d;
+}
+.tab-taskbar li:hover .tab-bd{
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 660px;
+    height: 400px;
+}
+.tab-taskbar li:hover .giaidau{
+    display: block;
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 220px;
+    height: 400px;
+}
+.tab-taskbar li .tab-bd .giaidau li{
+    display: block;
+    text-align: left;
+    margin: 0 10px;
+    border-bottom: 1px solid rgb(214, 212, 212);
+}
+.tab-taskbar li:hover .lich-bd{
+    display: block;
+    position: relative;
+    bottom: 400px;
+    left: 230px;
+    width: 200px;
+    height: 358px;
+}
+.tab-taskbar li .tab-bd .lich-bd li{
+    display: block;
+    text-align: left;
+    margin: 0 10px;
+    border-bottom: 1px solid rgb(214, 212, 212);
+}
+.tab-taskbar li:hover .tin-bd{
+    display: block;
+    position: absolute;
+    right: 0;
+    bottom:38px;
+    width: 220px;
+    height: 358px;
+}.tab-taskbar li .tab-bd .tin-bd li{
+    display: block;
+    text-align: left;
+    margin: 0 10px;
+    border-bottom: 1px solid rgb(214, 212, 212);
+}
+.tab-bd a{
+    color: black;
+}
+.tab-bd a:hover{
+    color: aliceblue ;
+}
+.tab-taskbar li .tab-sk{
+    background-color: white;
+    display: none;
+}
+.tab-taskbar li:hover .tab-sk{
+    display: block;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 220px;
+}
+.tab-taskbar li .tab-sk li{
+    display: block;
+    text-align: left;
+    margin: 0 10px;
+    border-bottom: 1px solid rgb(214, 212, 212);
+}
+.tab-sk a{
+    color: black;
+}
+.tab-sk a:hover{
+    color: aliceblue;
+}
+.tab-taskbar .tab-sk li:hover{
+    background-color: #78b43d;
+}
+.tab-sk{
+    border: 1px solid rgb(223, 223, 223);
+    border-top: 3px solid green;
+    border-radius: 0 0 7px 7px;
+}
+.tab-taskbar li .tab-ht{
+    background-color: white;
+    display: none;
+}
+.tab-ht a{
+    color: black;
+}
+.tab-ht a:hover{
+    color: aliceblue ;
+}
+.tab-taskbar li:hover .tab-ht{
+    display: block;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 440px;
+    height: 276px;
+}
+.tab-ht{
+    border: 1px solid rgb(223, 223, 223);
+    border-top: 3px solid green;
+    border-radius: 0 0 7px 7px;
+}
+.tab-taskbar li:hover .ht-r{
+    display: block;
+    position: relative;
+    bottom: 400px;
+    left: 220px;
+    width: 220px;
+    height: 400px;
+}
+.tab-taskbar li .tab-ht .ht-r li{
+    display: block;
+    text-align: left;
+    margin: 0 10px;
+    border-bottom: 1px solid rgb(214, 212, 212);
+}
+.tab-taskbar li:hover .ht-l{
+    display: block;
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 220px;
+    height: 400px;
+}
+.tab-taskbar li .tab-ht .ht-l li{
+    display: block;
+    text-align: left;
+    margin: 0 10px;
+    border-bottom: 1px solid rgb(214, 212, 212);
+}
+.tab-taskbar li .tab-thethao{
+    background-color: white;
+    display: none;
+}
+.tab-thethao{
+    border: 1px solid rgb(223, 223, 223);
+    border-top: 3px solid green;
+    border-radius: 0 0 7px 7px;
+}
+.tab-thethao a{
+    color: black;
+}
+.tab-thethao a:hover{
+    color: aliceblue ;
+}
+.tab-taskbar .tab-thethao li:hover{
+    background-color: #78b43d;
+}
+.tab-taskbar li:hover .tab-thethao{
+    display: block;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 440px;
+    height: 393px;
+}
+.tab-taskbar li .tab-thethao .ht-l li{
+    display: block;
+    text-align: left;
+    margin: 0 10px;
+    border-bottom: 1px solid rgb(214, 212, 212);
+}
+.tab-taskbar li .tab-thethao .ht-r li{
+    display: block;
+    text-align: left;
+    margin: 0 10px;
+    border-bottom: 1px solid rgb(214, 212, 212);
+}
+.main-news {
+    display: flex;
+    padding: 15px 0 10px 15px;
+}
+.main-news img{
+    width: 500px;
+    height: 333px;
+}
+.news-left{
+    width: 500px;
+    height: 100%;
+}
+.news-left h3{
+    text-transform: uppercase;
+}
+.news-left a{
+    color: black;
+}
+.main-news p{
+    color: rgb(172, 174, 175);
+    width: 500px;
+    padding: 10px 0;
+}
+.tab-news{
+    display: flex;
+    float: left;
+    padding: 10px 10px 10px 0;
+}
+.tab-news li{
+    float: left;
+    display: inline;
+    list-style: none;
+}
+.tab-news img{
+    margin-right: 15px;
+    width: 157px;
+    height: 97px;
+}
+.tab-news a{
+    color: black;
+    width: 157px;
+    float: left;
+    display: inline;
+    padding-top: 10px;
+}
+.news-right{
+    padding-left: 20px;
+    margin-right: 50px;
+    width: 200px;
+    height: 100%;
+    float: left;
+    display: inline;
+}
+.td{
+    color: #78b43d;
+}
+.td1{
+    color: #78b43d;
+}
+.news1{
+    border-bottom: 1px solid rgb(151, 151, 151);
+}
+.news1 a{
+    color: black;
+}
+.tab-news-right li{
+    width: 100%;
+    list-style: none;
+    padding: 5px 0 10px 0;
+}
+.poster{
+    width: 300px;
+    height: 600px;
+    background-image: url(https://tpc.googlesyndication.com/simgad/10611114656993806365);
+}
+.block-new {
+    width: 730px;
+    display: flex;
+}
+.block-new img{
+    max-width: 100%;
+}
+.block-new-left, .block-new-right{
+    flex: 1;
+    padding: 20px;
+}
+.drcpd h3{
+    width: 351px;
+    display: inline-block;
+    background-color: violet;
+    text-transform: uppercase;
+    color: azure;
+    border-radius: 10px 10px 0 0;
+    padding: 5px 5px;
+    text-align: center;
+}
+.drcpd img{
+    width: 100px;
+    height: 100px;
+    float: left;
+    border-radius: 20px;
+    padding: 5px 5px 5px 5px;
+}
+.drcpd{
+    width: 100%;
+    height: 100%;
+    display: inline;
+    border: 1px solid rgb(204, 203, 203);
+    border-radius: 10px;
+}
+.drcpd h4{
+    display: inline;
+}
+.drcpd-1{
+    padding: 5px 5px 5px 5px;
+    margin: 10px;
+    width: 100%;
+    display: inline-block;
+}
+.block-new-left p, .block-new-right p{
+    margin: 0 0 0 5px;
+    color: rgb(177, 173, 173);
+}
+.block-new-left h3, .block-new-right h3{
+    width: 351px;
+    float: left;
+    display: inline;
+    color: green;
+    text-transform: uppercase;
+    border-bottom: 1px solid green;
+    padding-bottom: 5px;
+}
+.block-new-left img, .block-new-right img{
+    width: 100%;
+    margin: 1px;
+}
+.block-new-left h4, .block-new-right h4{
+    font-size: 20px;
+    display: inline-block;
+    width: 100%;
+}
+.block-new-left a, .block-new-right a{
+    color: black;
+}
+.tab{
+    list-style: none;
+    width: 100%;
+    display: flex;
+    text-align: left;
+    margin: 10px 0;
+    padding-top: 5px;
+}
+.tab li{
+    margin-right: 7px;
+    border-radius: 20px;
+    background-color: rgb(233, 229, 229);
+    color: black; 
+    font-size: 13px;
+    text-align: center;
+}
+.tab a{
+    padding: 3px 5px;
+    width: 100%;
+    display: inline-block;
+    
+}
+.list_more{
+    display: inline-block;
+    width: 100%;
+    margin: 10px 0;
+}
+.list_more li{
+    display: inline-block;
+    width: 100%;
+    border-top: 1px solid gray;
+    padding: 10px 0;
+}
+.list_more a{
+    color: black;
+}
+.drcpd-list{
+    padding-left: 40px;
+    color: violet;
+}
+.drcpd-list li{
+    padding: 5px 5px 5px 5px;
+
+}
+.drcpd-list a{
+    color: black;
+}
+.du-lich{
+    display: flex;
+    width: 770px;
+    padding: 10px 0 10px 20px;
+    height: 100%;
+}
+.background{
+    padding: 0 0 0 20px;
+    width: 770px;
+}
+.background h3{
+    width: 100%;
+    display: inline-block;
+    text-transform: uppercase;
+    padding: 10px;
+    color: aliceblue;
+    background: url(https://cdn.24h.com.vn/upload/3-2023/images/2023-07-14/bg_dulich-1689300958-551-width1460height80.png);
+    background-size: 100%;
+}
+.img-du-lich{
+    width: 100%;
+    padding: 15px 10px 10px 0;
+}
+.du-lich-left h4{
+    font-size: 20px;
+    display: inline-block;
+    padding: 2px;
+}
+.du-lich-left, .du-lich-right{
+    flex: 1;
+    width: 350px;
+}
+.du-lich-left p{
+    width: 100%;
+    display: inline;
+    padding: 5px;
+    color: rgb(177, 173, 173);;
+}
+.du-lich-left a{
+    color: black;
+}
+.du-lich-right {
+    padding: 15px 10px 10px 10px;
+}
+.tab-right{
+    list-style: none;
+}
+.tab-right img{
+    width: 160px;
+    height: 100px;
+    padding: 0 15px 10px 10px;
+    float: left;
+    display: inline;
+}
+.tab-right li{
+    width: 100%;
+    float: left;
+    display: inline;
+}
+.tab-right a{
+    color: black;
+}
+.multimedia{
+    display: inline-block;
+    border: 1px solid rgb(207, 207, 207);
+    border-radius: 10px;
+}
+.tab-multimedia h3{
+    display: inline;
+    width: 100%;
+    float: left;
+    text-transform: uppercase;
+    color: green;
+    font-size: 20px;
+    margin-right: 10px;
+}
+.tab-multimedia{
+    list-style: none;
+    display: flex;
+    width: 770px;
+    padding: 20px;
+    background: url(https://cdn.24h.com.vn/upload/3-2024/images/2024-07-27/12323-1708661134-730-width730height50-1722043748-392-width730height50.png);   
+    background-size: 100%;
+    border: 0 20px;
+}
+.tab-multimedia li{
+    margin-right: 30px;
+}
+.tab-multimedia a{
+    font-size: 20px;
+    border-radius: 20px;
+    border-bottom: 1px solid green;
+    background-color: green;
+    color: aliceblue;
+    padding: 5px 10px;
+}
+.multimedia-left, .multimedia-right{
+    flex: 1;
+    width: 385px;
+    float: left;
+    display: inline;
+    padding: 20px 10px 10px 0;
+}
+.multimedia-left img{
+    display: inline;
+    width: 365px;
+    height: 261px;
+    padding: 0 0 0 20px;
+}
+.multimedia-left h4{
+    font-size: 20px;
+    padding: 0 0 0 20px;
+}
+.multimedia-right{
+    display: inline;
+}
+.multimedia-right img{
+    margin-right: 15px;
+    width: 160px;
+    height: 100px;
+    float: left;
+    display: inline;
+}
+.multimedia-right li{
+    padding: 0 0 10px 20px;
+    list-style: none;
+    float: left;
+    display: inline;
+}
+.multimedia-right a{
+    color: black;
+}
+.Thong-tin{
+    width: 1100px;
+    height: 387px;
+    border: 1px;
+    background-color: rgb(216, 212, 212);
+    padding: 20px;
+    margin: 20px 0;
+}
+.Thong-tin h3{
+    font-size: 20px;
+    text-transform: uppercase;
+    padding-left: 10px;
+    border-left: 5px solid rgb(104, 165, 104);
+}
+.tab-thong-tin{
+    padding: 10px 10px 10px 0;
+    display: flex;
+    list-style: none;
+}
+.tab-thong-tin img{
+    width: 242px;
+    height: 182px;
+    float: left;
+    display: inline;
+    margin-right: 30px;
+    padding-bottom: 10px;
+    padding-top: 5px;
+}
+.tab-thong-tin a{
+    float: left;
+    display: inline;
+    color: black;
+    margin-right: 14px;
+    padding: 0 10px 10px 0;
+    font-size: 17px;
+}
+.main-footer{
+    width: 1100px;
+    display: flex;
+}
+.footer-left, .footer-right{
+    flex: 1;
+    width: 500px;
+    display: inline;
+    float: left;
+}
+.footer-left{
+    border-right: 1px solid rgb(171, 171, 171);
+    padding-right: 10px;
+    margin-top: 40px;
+}
+.tab-footer{
+    display: inline;
+    float: left;
+    list-style: none;
+    text-transform: uppercase;
+    border-top: 1px solid rgb(180, 180, 180);
+    border-bottom: 1px solid rgb(180, 180, 180);
+    width: 100%;
+    font-size: 14px;
+}
+.tab-footer li{
+    display: inline-block;
+    padding: 10px 0 10px 0;
+    margin-left: 20px;
+}
+.tab-border a{
+    border-right: 1px solid rgb(180, 180, 180);
+    padding: 0 15px 0 0;
+}
+.tab-footer a{
+    display: inline;
+    color: rgb(116, 116, 116);
+}
+.tab-left{
+    list-style: none;
+}
+.footer-left h4{
+    padding: 10px 20px;
+}
+.tab-left li{
+    margin-left: 30px;
+    padding-bottom: 10px;
+}
+.footer-right{
+    padding: 20px;
+    margin-top: 30px;
+}
+.footer-right h4{
+    padding: 0 0 10px 0;
+}
+.footer-right img{
+    padding: 10px;
+}
+.footer-right p{
+    padding: 10px;
+}
+.gt{
+    width: 100%;
+    display: inline;
+    float: left;
+    padding: 20px;
+}
+.tab-gt{
+    display: flex;
+}
+.tab-gt li{
+    margin-left: 20px;
+    list-style: none;
+    text-transform: uppercase;
+    font-size: 15px;
+}
+.tab-gt a{
+    color: black;
+}
+.li-gt a{
+    color: rgb(5, 186, 5);
+    border-radius: 5px;
+    border: 1px solid rgb(128, 128, 128);
+    padding: 10px;
+}

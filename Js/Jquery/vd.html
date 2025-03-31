@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+      integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+
+    <!-- <button class="demo">click</button>
+    <p id="demo">Click on this paragraph</p>
+
+    <script>
+        $(document).ready(function(){
+            $("button").click(function(){
+                var getClass = $(this).attr("class")
+                $("p#" + getClass).addClass("active")
+                console.log("p#" + getClass)
+            })
+        })
+    </script> -->
+
+<!-- Yêu cầu: Click vào tab nào thi show hinh ảnh con của tab đó bên dưới (sử dụng html bên dưới thêm class va id tuỳ thích)
+chu ý: mỗi lần click thi chỉ 1 hình ảnh dc hien thi.
+Nghia la click vao TINTUC thi chi có hình ảnh của tt dc hien thi.
+click vao bongda thi chi có hình ảnh cua bong da dc hien thi... -->
+
+<style type="text/css">
+    .hide {
+      display: none;
+    }
+    .show {
+      display: block;
+    }
+    ul li {
+      display: inline-block;
+      margin: 0 10px;
+      background-color: red;
+    }
+  </style>
+  <div class="demo">
+    <ul>
+      <li class="content1">tin tuc</li>
+      <li class="content2">bong da</li>
+      <li class="content3">thoi trang</li>
+    </ul>
+    <div class="content">
+      <div class="hide show" id="content1">
+        <img src="https://photo.znews.vn/w480/Uploaded/spluaaa/2024_12_06/vinbrain.jpegdsdsda.jpg" >
+      </div>
+      <div class="hide" id="content2">
+        <img src="https://photo.znews.vn/w480/Uploaded/mfnuy/2024_12_06/de_brybe.jpg" >
+      </div>
+      <div class="hide" id="content3">
+        <img src="https://photo.znews.vn/w360/Uploaded/rotnba/2024_12_06/Screen_Shot_2024_12_06_at_16.12.jpg" >
+      </div>
+    </div>
+  </div>
+  <script>
+    $(document).ready(function(){
+        $("li").click(function(){
+            $(".hide").hide()
+            var clickLi=$(this).attr("class")
+            $("#" + clickLi).show()
+        })
+    })
+  </script>
+</body>
+</html>

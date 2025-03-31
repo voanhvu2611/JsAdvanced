@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //1
+        let arr=[
+            {id: 'join', name: "John Smith", age: 20},
+            {id: 'ann', name: "Ann Smith", age: 24},
+            {id: 'pete', name: "Pete Peterson", age: 31},
+        ];
+        let user=arr.map((item)=>{
+            return item.id
+        })
+        console.log(user)
+        //2
+        var objCha={
+            "bao1":{
+                "xx": "baovic",
+                "yy": "baovic@gmail.com"
+            },
+            "bao2":{
+                "xx": "baovic2",
+                "yy": "baovic@gmail.com2"
+            },
+            "bao3":{
+                "xx": "baovic3",
+                "yy": "baovic@gmail.com3"
+            },
+            "bao4":{
+                "xx": "baovic4",
+                "yy": "baovic@gmail.com4"
+            }
+        }
+        Object.keys(objCha).map((key)=>{
+            //console.log(key,"-", objCha[key].xx)
+        })
+        localStorage.setItem("index11", JSON.stringify(objCha))
+        //console.log(objCha)
+        //3
+        var obj={}
+        arr.map((item)=>{
+            obj[item.id]=item
+        })
+        console.log(obj)
+    </script>
+</body>
+</html>

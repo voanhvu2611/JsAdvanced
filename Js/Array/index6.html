@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- lay array bên bài index5 ra(chu y kiem tra co k)
+*   dung vòng lặp map hiển thị duy nhất 1 số 9 ra
+*   từ vào array này, dùng MAP(hoac for) lấy các value <= 5 ra và đưa vào arr mới , và consolo array cuối cùng để xem kêt quả.
+*   tương tự vào array này, dùng filter(lọc) lấy các value <= 5 ra và đưa vào arr mới , và consolo array cuối cùng để xem kêt quả.
+*   và đưa arr mới vao local -->
+    <script>
+        var index6 =JSON.parse(localStorage.getItem("index5"))
+        if(index6){
+            index6.map(value=>{
+                if(value==9){
+                    console.log(value)
+                }
+            })
+            var Num2=[]
+            index6.map(value=>{
+                if(value<=5){
+                    Num2.push(value)
+                }
+            })
+            console.log(Num2)
+            var filterArray= Num2.filter(value=>value<=5)
+            console.log(filterArray)
+            localStorage.setItem("filterArray",JSON.stringify(Num2)) 
+        }
+        else{
+            console.log("Khong tim thay array")
+        }
+    </script>
+</body>
+</html>

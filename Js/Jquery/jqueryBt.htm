@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .ACTIVE{
+
+    }
+    .ul{
+        background-color: aqua;
+    }
+</style>
+<body>
+    <h1 class="ACTIVE1">Hello</h1>
+    <p class="p1">hello1</p>
+    <button class="btn1">a</button>
+    <ul class="ul-1">
+        <li class="li-1"><button class="ul-btn">màu</button></li>
+        <li class="li-2"><button class="ul-btn1">màu</button></li>
+        <li class="li-3"><button class="ul-btn2">màu</button></li>
+        <li class="li-4"><button class="ul-btn3">màu</button></li>
+    </ul>
+    <script
+        src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer"
+    ></script>
+    <script>
+            //         bai tap 1:
+
+            // -   tao 1 the "a"
+            //     -   click vao the "a" lan dau thi them class "ACTIVE" vao the a
+            //     -   click vao the "a" lan 2 , neu co class "ACTIVE" thi xoa class do di.
+            //         tuong tu lan 3 va 4.
+
+            // bai tap 2:
+
+            // -   tao 1 the "a"
+            //     -   click vao the "a" lan dau thi them class "ACTIVE" vao the a va dong thoi HIDE P di
+            //     -   click vao the "a" lan 2 , neu co class "ACTIVE" thi xoa class do di va show the P len
+            //         tuong tu lan 3 va 4.
+
+            // bai tap 3:
+
+            // -   Tao 1 ul va 4 LI, cho mỗi LI 1 class hoặc ID rieng.
+            // -   Click vao Li có CLASS/ID nao thi them màu vao cho Li do
+            $(document).ready(function(){
+                // $(".btn1").click(function(){
+                //     var check=$(".ACTIVE1").hasClass("ACTIVE")
+                //     if(check){
+                //         $(".ACTIVE1").removeClass("ACTIVE")
+                // }
+                //     else{
+                //         $(".ACTIVE1").addClass("ACTIVE")
+                //     }
+                // })
+                
+                $(".btn1").click(function(){
+                    var check=$(".ACTIVE1").hasClass("ACTIVE")
+                    if(check){
+                        $(".ACTIVE1").removeClass("ACTIVE")
+                        $(`.p1`).hide()
+                    }
+                    else{
+                        $(".ACTIVE1").addClass("ACTIVE")
+                        $(`.p1`).show()
+                }
+            }
+                )
+                $(".ul-btn").click(function(){
+                    var check=$(".ul").hasClass("li-1")
+                    if(check){
+                        $(".li-1").removeClass("ul")
+                    }
+                    else{
+                        $(".li-1").addClass("ul")
+                    }
+
+                })
+                $(".ul-btn1").click(function(){
+                    var check=$(".ul").hasClass("li-2")
+                    if(check){
+                        $(".li-2").removeClass("ul")
+                    }
+                    else{
+                        $(".li-2").addClass("ul")
+                    }
+
+                })
+                $(".ul-btn2").click(function(){
+                    var check=$(".ul").hasClass("li-3")
+                    if(check){
+                        $(".li-3").removeClass("ul")
+                    }
+                    else{
+                        $(".li-3").addClass("ul")
+                    }
+
+                })
+                $(".ul-btn3").click(function(){
+                    var check=$(".ul").hasClass("li-4")
+                    if(check){
+                        $(".li-4").removeClass("ul")
+                    }
+                    else{
+                        $(".li-4").addClass("ul")
+                    }
+
+                })
+            }
+            )
+    </script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    form>*{
+        display: block;
+        margin: 5px;
+    }
+</style>
+<body>
+    <!-- # Bai 3
+
+Tao 1 form có 2 input: username và email
+
+-   click submit form thi lấy 2 value trên dua vao objCon, dùng xx và yy làm key cố định
+    (nhớ kiêm tra xem user va email da nhap chua, chứa thi báo lỗi, ok hết thi đưa vào obj8Con)
+    {
+    'xx': 'baovic'
+    'yy': 'ac@gmail.com'
+    }
+    sau do dua objCon vao objCha nhu sau và dùng username nhập vào làm key
+    {
+    'baovic': {
+    'xx': 'baovic'
+    'yy': 'ac@gmail.com'
+    },
+    }
+    => đưa vào local giữ lại.
+
+nhap tiep lan 2 thi them vao objcha nhu sau:
+{
+'baovic': {
+'xx': 'baovic'
+'yy': 'ac@gmail.com'
+},
+‘namihuong’: {
+'xx': 'namihuong'
+'yy': 'namihuong'
+},
+,
+‘thuan’: {
+'xx': 'thuan'
+'yy': 'thuan@gmail.com'
+}
+}
+=> đưa vào local giữ lại.
+
+tuong tu lan 3:
+{
+'baovic': {
+'xx': 'baovic'
+'yy': 'ac@gmail.com'
+},
+‘namihuong’: {
+'xx': 'namihuong'
+'yy': 'ac@gmail.com'
+},
+nam: {
+'xx': 'nam'
+'yy': 'ac@gmail.com'
+}
+}
+=> đưa vào local giữ lại, nghĩa là mở trong local mà ra dc định dạng như trên là ok.
+--- -->
+<script
+    src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+    integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+></script>
+<form action="">
+    <label for="">User</label>
+    <input id="user" type="text">
+    <span class="cu" style="color: red; display: none;">Bạn chưa nhập User</span>
+    <label for="">Email</label>
+    <input id="email" type="text">
+    <span class="ce" style="color: red; display: none;">Bạn chưa nhập email</span>
+    <button type="submit">submit</button>
+</form>
+<script>
+    $(document).ready(function(){
+        var objCha={}
+        $("form").submit(function(event){
+            event.preventDefault()
+            var check=true
+            var user=$("#user").val()
+            var email=$("#email").val()
+            if(user==""){
+                $(".cu").show()
+                check=false
+            }
+            else{
+                $(".cu").hide()
+            }
+            if(email==""){
+                $(".ce").show()
+                check=false
+            }
+            else{
+                $(".ce").hide()
+            }
+            if(check){
+                var objCon={}
+                objCon.xx=user
+                objCon.yy=email
+                objCha[objCon.xx]=objCon
+                localStorage.setItem("Object1",JSON.stringify(objCha))
+                console.log(objCha)
+
+            }
+        })
+    })
+</script>
+
+</body>
+</html>

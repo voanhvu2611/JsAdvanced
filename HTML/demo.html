@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        .container {
+            max-width: 1140px;
+            width: 100%;
+            display: flex;
+        }
+
+        .left {
+            background-color: aqua;
+        }
+
+        .box1 {
+            background-color: red;
+        }
+
+        .box2 {
+            background-color: green;
+        }
+
+
+
+        .left {
+            width: 29%;
+            margin-right: 2%;
+        }
+
+        .right {
+            display: flex;
+            width: 69%;
+        }
+
+        .box1,
+        .box2 {
+            width: 49%;
+        }
+
+        div {
+            height: 300px;
+        }
+
+        /* Tablet */
+        /* 0 - 1023px */
+        @media only screen and (max-width: 1023px) {
+            .right {
+                flex-direction: column;
+            }
+
+            .left {
+                order: 2;
+            }
+
+            .right {
+                order: 1;
+            }
+
+            .box1,
+            .box2 {
+                width: 100%;
+            }
+        }
+
+        /*0-768:  phone */
+        @media only screen and (max-width: 768px) {}
+    </style>
+
+    <div class="container">
+        <div class="left"></div>
+        <div class="right">
+            <div class="box1"></div>
+            <div class="box2"></div>
+        </div>
+    </div>
+</body>
+
+</html>

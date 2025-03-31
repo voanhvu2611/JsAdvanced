@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+      integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script>
+      $(document).ready(function () {
+        // Dùng ngoặc vuông để khai báo 1 mảng dữ liệu
+        // Một array sẽ có index bắt đầu từ vị trí 0
+        var danhSachHocSinh = ['Vu', 'Thuan', "Nam", "Huong"]
+
+        // Xem độ dài của mảng danhSachHocSinh
+        // console.log(danhSachHocSinh.length);
+
+        // Xem giá trị phần tử thứ 1 trong mảng (Thuan)
+        // console.log(danhSachHocSinh[1])
+
+        // Lặp qua từng phần tử của mảng bắt đầu từ vị trí đầu tiên (0) đến vị trí phần tử cuối cùng length - 1
+        //  Ở đây length là 4 và - 1 sẽ là 3 vì mảng có 4 phần tử
+        for(var i = 0; i <= danhSachHocSinh.length ; i++) {
+            //console.log(danhSachHocSinh[i])
+        }
+
+        // Thêm phần tử vào vị trí cuối cùng của mảng
+        // danhSachHocSinh.push("Hello")
+        // console.log(danhSachHocSinh);
+
+        // Xoá phần tử ở trị trí cuối cùng của mảng
+        // danhSachHocSinh.pop()
+        // console.log(danhSachHocSinh);
+
+        // Thêm phần  tử vào vị trí đầu tiên của mảng
+        // danhSachHocSinh.unshift('Hoang')
+        // console.log(danhSachHocSinh);
+
+        // Xoá phần tử vị trí đầu tiên của mảng
+        // danhSachHocSinh.shift()
+        // console.log(danhSachHocSinh);
+
+          // hàm map: sẽ lặp qua từng phần tử của mảng giống như for, nhưng không cần phải khai báo index
+          // item: từng phần tử của mảng, index là vị trí của từng phần tử
+          // hàm map sẽ return (trả về)  1 mảng mới
+        var danhSachHocSinhNew = danhSachHocSinh.map(function(item){
+          if(item == "Nam") {
+          }
+        })
+
+      })
+
+      // Filter: giống map ở đoạn lặp qua từng phần tử, nhưng sẽ trả về 1 mảng với các phần tử thoả mãn điều kiện
+      var stt = [0,1,2,3,4,5,6,7,8,9,10]
+
+      var cacSoNhoHon5 = stt.filter((item, index) => {
+        return item < 5
+      })
+      console.log(cacSoNhoHon5)
+
+      var tong = 0
+      // for(var i = 0; i <= stt.length - 1; i++) {
+      //   tong = tong + stt[i]
+      // }
+
+      stt.map((item, index) => {
+        tong= tong + item
+      })
+
+      console.log(tong);
+
+
+      var numbers = [1,2,3]
+
+            localStorage.setItem("numbers", JSON.stringify(numbers))
+
+            var data = localStorage.getItem("numbers")
+
+            if(data) {
+              data = JSON.parse(data)
+            }
+
+            console.log({data})
+    </script>
+  </body>
+</html>
