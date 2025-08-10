@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //Pass by value(Truyền theo giá trị)
+        //1. Sap chép giá trị của biến: let y = x;
+        //2. Truyền bản sao vào bên trong hàm
+        //Đặc điểm: Gán lại tham số vào hàm, không làm thay đổi biên bên ngoài hàm
+
+        //Pass by reference(Truyền theo tham chiếu)
+        //Truyển trực tiếp tham chiếu của biến vào bên trong hàm
+        //Đặc điểm: Gán lại tham số trong hàm, ngay lập tức biến ngoài hàm cũng bị thay đổi 
+        
+        function changeValue(y){
+            y = 20
+        }
+
+        let x = 10;
+
+        changeValue(x)
+        console.log(x); //10
+        
+    </script>
+</body>
+</html>

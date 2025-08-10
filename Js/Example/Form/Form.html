@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Form.css">
+</head>
+
+<body>
+    <div class="main">
+
+        <form action="" method="POST" class="form" id="form-1">
+            <h3 class="heading">Signup Employee</h3>
+            <p class="desc">Edit employee details</p>
+
+            <div class="spacer"></div>
+
+            <div class="profile-section">
+                <label for="avatar-upload" class="avatar-wrapper">
+                    <img src="https://participons.mauges-sur-loire.fr/decidim-packs/media/images/default-avatar-aaa9e55bac5d7159b847.svg"
+                        alt="Avatar" class="profile-img-preview" id="avatarPreview">
+                    <div class="edit-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 512 512"><!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                            <path fill="#74C0FC"
+                                d="M149.1 64.8L138.7 96 64 96C28.7 96 0 124.7 0 160L0 416c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-256c0-35.3-28.7-64-64-64l-74.7 0L362.9 64.8C356.4 45.2 338.1 32 317.4 32L194.6 32c-20.7 0-39 13.2-45.5 32.8zM256 192a96 96 0 1 1 0 192 96 96 0 1 1 0-192z" />
+                        </svg>
+                    </div>
+                    <input type="file" id="avatar-upload" class="profile-img" accept="image/*" />
+                </label>
+            </div>
+
+
+            <div class="grid">
+                <div class="form-group">
+                    <label for="firstname" class="form-label">Họ và tên đệm</label>
+                    <input id="firstname" name="firstname" type="text" placeholder="VD: Nguyễn Văn"
+                        class="form-control">
+                    <span class="form-message"></span>
+                </div>
+                <div class="form-group">
+                    <label for="lastname" class="form-label">Tên</label>
+                    <input id="lastname" name="lastname" type="text" placeholder="VD: A" class="form-control">
+                    <span class="form-message"></span>
+                </div>
+            </div>
+
+            <div class="grid-2">
+                <div class="form-group">
+                    <label for="birthday" class="form-label">Ngày Sinh</label>
+                    <input type="date" name="birthday" id="birthday" min="1900-01-01" class="form-control">
+                    <span class="form-message"></span>
+                </div>
+                <div class="form-group">
+                    <label for="age" class="form-label">Tuổi</label>
+                    <input id="age" name="age" type="number" class="form-control" readonly>
+                    <span class="form-message"></span>
+                </div>
+                <div class="form-group">
+                    <label for="gender" class="form-label">Giới tính</label>
+                    <select id="gender" name="gender" class="form-select">
+                        <option value="">---Chọn Giới Tính---</option>
+                        <option value="male">Nam</option>
+                        <option value="female">Nữ</option>
+                        <option value="other">Khác</option>
+                    </select>
+                    <span class="form-message"></span>
+                </div>
+            </div>
+
+            <div class="grid">
+                <div class="form-group">
+                    <label for="province" class="form-label">Tỉnh/TP</label>
+                    <select id="province" name="province" class="form-select">
+                        <option value="">---Chọn Tỉnh/TP---</option>
+                    </select>
+                    <span class="form-message"></span>
+                </div>
+                <div class="form-group">
+                    <label for="district" class="form-label">Quận/Huyện</label>
+                    <select id="district" name="district" class="form-select">
+                        <option value="">---Chọn Quận/Huyện---</option>
+                    </select>
+                    <span class="form-message"></span>
+                </div>
+            </div>
+
+            <div class="grid">
+                <div class="form-group">
+                    <label for="ward" class="form-label">Phường/Xã</label>
+                    <select id="ward" name="ward" class="form-select">
+                        <option value="">---Chọn Phường/Xã---</option>
+                    </select>
+                    <span class="form-message"></span>
+                </div>
+                <div class="form-group">
+                    <label for="address" class="form-label">Địa chỉ</label>
+                    <input id="address" name="address" type="text" placeholder="VD: Số nhà, tên đường,..."
+                        class="form-control">
+                    <span class="form-message"></span>
+                </div>
+            </div>
+
+            <div class="grid">
+                <div class="form-group">
+                    <label for="startdate" class="form-label">Ngày bắt đầu làm việc</label>
+                    <input type="date" name="startdate" id="startdate" class="form-control">
+                    <span class="form-message"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="employeeId" class="form-label">Mã số nhân viên</label>
+                    <input id="employeeId" name="employeeId" type="text" placeholder="VD: 9293922" class="form-control">
+                    <span class="form-message"></span>
+                </div>
+            </div>
+
+            <div class="grid">
+                <div class="form-group">
+                    <label for="position" class="form-label">Chức Vụ</label>
+                    <select id="position" name="position" class="form-select">
+                        <option value="">---Chọn Chức Vụ---</option>
+                        <option value="manager">Quản lý</option>
+                        <option value="developer">Lập trình viên</option>
+                        <option value="designer">Thiết kế</option>
+                        <option value="tester">Kiểm thử</option>
+                    </select>
+                    <span class="form-message"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="department" class="form-label">Phòng Ban</label>
+                    <select id="department" name="department" class="form-select">
+                        <option value="">---Chọn Phòng Ban---</option>
+                        <option value="it">Công nghệ thông tin</option>
+                        <option value="hr">Nhân sự</option>
+                        <option value="marketing">Marketing</option>
+                        <option value="sales">Kinh doanh</option>
+                    </select>
+                    <span class="form-message"></span>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="email" class="form-label">Email</label>
+                <input id="email" name="email" type="email" placeholder="VD: email@domain.com" class="form-control">
+                <span class="form-message"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="phone" class="form-label">Số điện thoại</label>
+                <input id="phone" name="phone" type="tel" placeholder="VD: 0123456789" class="form-control">
+                <span class="form-message"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="password" class="form-label">Mật khẩu</label>
+                <input id="password" name="password" type="password" placeholder="Nhập mật khẩu" class="form-control">
+                <span class="form-message"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="password_confirmation" class="form-label">Nhập lại mật khẩu</label>
+                <input id="password_confirmation" name="password_confirmation" placeholder="Nhập lại mật khẩu"
+                    type="password" class="form-control">
+                <span class="form-message"></span>
+            </div>
+
+            <button class="form-submit">Đăng ký</button>
+        </form>
+    </div>
+    <script src="FormValidator.js"></script>
+    <script>
+        Validator({
+            form: "#form-1",
+            formGroupSelector: ".form-group",
+            errorSelector: ".form-message",
+            rules: [
+                Validator.isRequired("#firstname", "Vui lòng nhập họ và tên đệm"),
+                Validator.isRequired("#lastname", "Vui lòng nhập tên"),
+                Validator.isRequired("#birthday", "Vui lòng chọn ngày sinh"),
+                Validator.isRequired("#gender", "Vui lòng chọn giới tính"),
+                Validator.isRequired('#province', 'Vui lòng chọn tỉnh/thành phố'),
+                Validator.isRequired('#district', 'Vui lòng chọn quận/huyện'),
+                Validator.isRequired('#ward', 'Vui lòng chọn phường/xã'),
+                Validator.isRequired("#address", "Vui lòng nhập địa chỉ"),
+                Validator.isRequired("#startdate", "Vui lòng chọn ngày bắt đầu làm việc"),
+                Validator.isRequired("#employeeId", "Vui lòng nhập mã số nhân viên"),
+                Validator.isRequired("#position", "Vui lòng chọn trường này"),
+                Validator.isRequired("#department", "Vui lòng chọn trường này"),
+                Validator.isRequired("#email"),
+                Validator.isEmail("#email"),
+                Validator.isRequired("#phone"),
+                Validator.isPhoneNumber("#phone"),
+                Validator.minLength("#password", 6),
+                Validator.isRequired("#password_confirmation"),
+                Validator.isConfirmed("#password_confirmation", function () {
+                    return document.querySelector("#form-1 #password").value;
+                }, "Mật khẩu nhập lại không chính xác"),
+                //Validator.isRequired('input[name="gender"]', "Vui lòng chọn giới tính"),
+            ],
+
+            onSubmit: function (data) {
+                data.fullAddress = getFullAddress();
+                // Call API to register
+                console.log(data);
+                alert("Đăng kí thành công")
+            }
+        })
+    </script>
+</body>
+
+</html>

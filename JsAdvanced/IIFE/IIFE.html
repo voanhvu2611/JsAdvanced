@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //IIFE là viết tắt của Immediately Invoked Function Expression,
+        //tức là hàm được định nghĩa và thực thi ngay lập tức sau khi được khai báo.
+        //Luôn luôn dùng dấu ; trước IIFE
+        // Tại sao lại dùng IIFE?
+        // Tạo phạm vi riêng (scope): Biến bên trong IIFE không ảnh hưởng ra bên ngoài.
+        // Tránh xung đột biến toàn cục.
+        // Chạy code khởi tạo ngay lập  tức.
+
+        //Ex
+        const app = (function () {
+            //Private
+            const cars = []
+
+            return {
+                add(car) {
+                    cars.push(car)
+                },
+                edit(index, icar) {
+                    cars[index] = car
+                },
+                delete(index) {
+                    cars.splice(index, 1)
+                }
+            }
+        })()
+        
+
+    </script>
+</body>
+
+</html>
